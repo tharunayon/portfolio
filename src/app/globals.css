@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0B0E14; /* Deep dark background like n8n */
+  --foreground: #e2e8f0;
+  
+  --n8n-orange: #FF6D5A;
+  --n8n-green: #11B86C;
+  --n8n-purple: #925CFF;
+  --n8n-blue: #00B1E1;
+  --node-bg: #1A212E;
+  --node-border: #2E3A4D;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-n8n-orange: var(--n8n-orange);
+  --color-n8n-green: var(--n8n-green);
+  --color-n8n-purple: var(--n8n-purple);
+  --color-n8n-blue: var(--n8n-blue);
+  --color-node-bg: var(--node-bg);
+  --color-node-border: var(--node-border);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom background grid pattern to mimic a canvas */
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+/* Hide scrollbar for cleaner look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--node-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
